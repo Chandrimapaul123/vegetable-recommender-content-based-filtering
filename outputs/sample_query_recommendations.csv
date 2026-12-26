@@ -1,0 +1,6 @@
+name,category,season,taste_profile,cooking_methods,calories_kcal,fiber_g,similarity_score
+Parsnip,Root,Winter,sweet nutty spiced,roast mash soup puree,75,4.9,0.1917
+Artichoke,Flower Bud,Spring,nutty earthy slightly-sweet,steam braise roast grill,47,5.4,0.1221
+Acorn Squash,Squash,Autumn,mildly-sweet nutty,roast bake stuff,40,1.5,0.0998
+Pumpkin,Squash,Autumn,sweet nutty earthy,roast soup curry bake puree,26,0.5,0.0824
+Sweet Potato,Tuber,Autumn,sweet creamy earthy,bake roast mash fry curry,86,3.0,0.0769

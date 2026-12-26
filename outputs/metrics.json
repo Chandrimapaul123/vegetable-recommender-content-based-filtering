@@ -1,0 +1,164 @@
+{
+  "catalog_size": 60,
+  "categories": {
+    "Leafy Green": 11,
+    "Root": 7,
+    "Cruciferous": 5,
+    "Allium": 5,
+    "Fruit Vegetable": 5,
+    "Gourd": 5,
+    "Stem": 5,
+    "Tuber": 4,
+    "Squash": 4,
+    "Legume Pod": 4,
+    "Grain Vegetable": 1,
+    "Fungi": 1,
+    "Flower Bud": 1,
+    "Pod": 1,
+    "Rhizome": 1
+  },
+  "hybrid_metrics_k5": {
+    "category_hit_rate_at_5": 0.9636,
+    "category_norm_precision_at_5": 0.8209,
+    "culinary_jaccard_at_5": 0.1964,
+    "intra_list_diversity_at_5": 0.7239,
+    "catalog_coverage_at_5": 0.9833
+  },
+  "sample_recommendations": {
+    "Spinach": [
+      {
+        "name": "Swiss Chard",
+        "category": "Leafy Green",
+        "similarity_score": 0.4945
+      },
+      {
+        "name": "Mustard Greens",
+        "category": "Leafy Green",
+        "similarity_score": 0.4036
+      },
+      {
+        "name": "Kale",
+        "category": "Leafy Green",
+        "similarity_score": 0.3844
+      },
+      {
+        "name": "Arugula",
+        "category": "Leafy Green",
+        "similarity_score": 0.38
+      },
+      {
+        "name": "Fenugreek Leaves",
+        "category": "Leafy Green",
+        "similarity_score": 0.3764
+      }
+    ],
+    "Broccoli": [
+      {
+        "name": "Kohlrabi",
+        "category": "Cruciferous",
+        "similarity_score": 0.3826
+      },
+      {
+        "name": "Brussels Sprouts",
+        "category": "Cruciferous",
+        "similarity_score": 0.3339
+      },
+      {
+        "name": "Cauliflower",
+        "category": "Cruciferous",
+        "similarity_score": 0.3209
+      },
+      {
+        "name": "Bell Pepper",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.3092
+      },
+      {
+        "name": "Cabbage",
+        "category": "Cruciferous",
+        "similarity_score": 0.305
+      }
+    ],
+    "Sweet Potato": [
+      {
+        "name": "Yam",
+        "category": "Tuber",
+        "similarity_score": 0.4424
+      },
+      {
+        "name": "Potato",
+        "category": "Tuber",
+        "similarity_score": 0.4225
+      },
+      {
+        "name": "Taro",
+        "category": "Tuber",
+        "similarity_score": 0.4196
+      },
+      {
+        "name": "Parsnip",
+        "category": "Root",
+        "similarity_score": 0.3322
+      },
+      {
+        "name": "Ginger",
+        "category": "Rhizome",
+        "similarity_score": 0.2549
+      }
+    ],
+    "Eggplant": [
+      {
+        "name": "Okra",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.4245
+      },
+      {
+        "name": "Tomato",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.4236
+      },
+      {
+        "name": "Collard Greens",
+        "category": "Leafy Green",
+        "similarity_score": 0.3361
+      },
+      {
+        "name": "Bell Pepper",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.3196
+      },
+      {
+        "name": "Onion",
+        "category": "Allium",
+        "similarity_score": 0.2711
+      }
+    ],
+    "Bell Pepper": [
+      {
+        "name": "Green Chili",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.4157
+      },
+      {
+        "name": "Tomato",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.3986
+      },
+      {
+        "name": "Eggplant",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.3196
+      },
+      {
+        "name": "Okra",
+        "category": "Fruit Vegetable",
+        "similarity_score": 0.3162
+      },
+      {
+        "name": "Bitter Gourd",
+        "category": "Gourd",
+        "similarity_score": 0.3161
+      }
+    ]
+  }
+}

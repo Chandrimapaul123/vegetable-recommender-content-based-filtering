@@ -1,0 +1,5 @@
+text_weight,nutrition_weight,category_hit_rate_at_5,category_norm_precision_at_5,culinary_jaccard_at_5,intra_list_diversity_at_5,catalog_coverage_at_5
+1.0,0.0,1.0,0.9536,0.2115,0.845,1.0
+0.75,0.25,0.9636,0.8209,0.1964,0.7239,0.9833
+0.5,0.5,0.9455,0.5724,0.171,0.5554,1.0
+0.0,1.0,0.6909,0.3106,0.1295,0.1619,1.0
